@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hw-purple-dark: #2d005f;
+  --color-hw-purple-main: #5e17eb;
+  --color-hw-purple-light: #f4f0ff;
+  --color-hw-orange: #ff5c35;
+  --color-hw-gray-bg: #f8f9fa;
+  --color-hw-border: #e9ecef;
+}
+
+/* Base Reset */
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: #f8f9fa; /* HelloWork light gray bg */
+  color: #2d005f;
+  font-family: 'Inter', -apple-system, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* HelloWork Specific Layout */
+.hw-header {
+  background: white;
+  border-bottom: 1px solid #e9ecef;
+  height: 72px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.hw-hero {
+  background: white;
+  padding: 48px 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.hw-search-container {
+  background: white;
+  border: 2px solid #5e17eb;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  box-shadow: 0 4px 12px rgba(94, 23, 235, 0.1);
+}
+
+.hw-job-card {
+  background: white;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  padding: 24px;
+  transition: all 0.2s ease;
+  display: flex;
+  gap: 20px;
+}
+
+.hw-job-card:hover {
+  border-color: #5e17eb;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+.hw-btn-primary {
+  background: #5e17eb;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+.hw-btn-primary:hover {
+  background: #4a11b8;
+}
+
+.hw-badge {
+  background: #f4f0ff;
+  color: #5e17eb;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.hw-footer {
+  background: #2d005f;
+  color: white;
+  padding: 60px 0;
+}
